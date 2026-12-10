@@ -172,5 +172,3 @@ authorised automatically.
 | Functionality (1.5) | auth, JWT, protected routes + RBAC, notes CRUD, Socket.IO chat, EventEmitter: all covered by 31 passing tests |
 | API design (0.5) | REST resources, correct status codes, consistent JSON errors, Bearer or cookie auth |
 | Clean code (0.5) | config / models / controllers / routes / middleware / events / sockets folders, async error wrapper, central error handler, no secrets in code |
-#   B a c k e n d _ A s s i g n m e n t _ 0 4  
- 
